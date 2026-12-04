@@ -1,0 +1,20 @@
+# requirements.txt - THE SHOPPING LIST
+# Every library the app needs, with EXACT versions ("==").
+# The saved model must be loaded with the same scikit-learn/numpy/pandas
+# versions that trained it, so these four are pinned to what is in your .venv.
+scikit-learn==1.9.1
+numpy==2.5.1
+pandas==3.0.5
+joblib==1.5.3
+
+# The web server pieces - pinned to the versions the tests passed with.
+fastapi==0.165.0
+starlette==1.10.0
+pydantic==2.14.4
+uvicorn[standard]==0.54.0
+
+# Only needed to run the tests (test_app.py).
+# Newer Starlette (the engine inside FastAPI) uses "httpx2" for its TestClient,
+# not the old "httpx" package.
+httpx2==2.16.2
+pytest==9.2.0
